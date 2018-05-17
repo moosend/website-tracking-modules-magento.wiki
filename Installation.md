@@ -1,4 +1,4 @@
-Currently Blog MX extension can be installed only via composer. Follow these steps to install this extension on your store.
+You can install Moosend Website Tracking Integration for Magento via [composer](https://getcomposer.org/). Follow these steps to install this extension on your store.
 
 1. Backup your store's database and web directory.
 2. Login to SSH console on your server and navigate to root directory of the Magento 2 store.
